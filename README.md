@@ -1,5 +1,10 @@
 # Agentic Error Summary for Outlook
 
+> This repo is no longer maintained. The Outlook version now lives with the
+> Gmail version in
+> [ai-error-triage-for-gmail](https://github.com/ryanjayleyva/ai-error-triage-for-gmail),
+> one repo with a folder per mail provider.
+
 ![The email flow](assets/agentic-error-summary-for-outlook.webp)
 
 A Celigo integrator.io template that emails an AI-written summary of recent
