@@ -2,7 +2,7 @@
 
 > This repo is no longer maintained. The Outlook version now lives with the
 > Gmail version in
-> [ai-error-triage-for-gmail](https://github.com/ryanjayleyva/ai-error-triage-for-gmail),
+> [integrator-io-ai-error-triage](https://github.com/ryanjayleyva/integrator-io-ai-error-triage),
 > one repo with a folder per mail provider.
 
 ![The email flow](assets/agentic-error-summary-for-outlook.webp)
